@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 export default function Navbar() {
@@ -6,37 +5,37 @@ export default function Navbar() {
     <nav className="flex items-center justify-between px-8 py-4 bg-white border-b border-gray-100">
       {/* Logo Section */}
       <div className="flex items-center">
-        {/* <Image
-          src="/test1.png"
-          alt="Arcane Web Solutions Logo"
-          width={100}
-          height={40}
-          className="object-contain"
-        /> */}
-        <Link href="/" className="group flex items-center space-x-1">
-          {/* The "A" and "S" */}
-          <span className="text-2xl font-black tracking-tighter text-brand-dark uppercase">
-            A{/* The Stylized "W" */}
-            <span className="inline-block text-3xl font-serif italic text-brand-green leading-none transform -translate-y-1 px-0.5">
+        <Link href="/" className="group flex items-center">
+          <div className="flex items-baseline font-bold tracking-tighter">
+            {/* The 'A' */}
+            <span className="text-3xl text-brand-dark">A</span>
+
+            {/* The 'W' - Bold, Different Font, and Brand Green */}
+            <span className="text-4xl text-brand-green italic font-serif mx-[-2px] drop-shadow-sm">
               W
             </span>
-            S
-          </span>
 
-          {/* Optional: Sub-text for "Arcane Web Solutions" */}
-          <div className="hidden lg:block border-l border-gray-200 ml-3 pl-3">
-            <span className="text-[10px] uppercase tracking-[0.2em] font-semibold text-gray-400 block leading-tight">
+            {/* The 'S' */}
+            <span className="text-3xl text-brand-dark">S</span>
+          </div>
+
+          {/* Vertical Divider and Full Name */}
+          <div className="ml-4 pl-4 border-l border-gray-200 hidden sm:block">
+            <p className="text-[10px] uppercase tracking-[0.3em] font-bold text-brand-dark leading-none">
               Arcane
-            </span>
-            <span className="text-[10px] uppercase tracking-[0.2em] font-semibold text-gray-400 block leading-tight">
+            </p>
+            <p className="text-[10px] uppercase tracking-[0.3em] font-medium text-brand-muted mt-1 leading-none">
               Web Solutions
-            </span>
+            </p>
           </div>
         </Link>
       </div>
 
       {/* Navigation Links */}
       <div className="hidden md:flex space-x-8 text-sm font-medium text-brand-dark">
+        <Link href="/" className="hover:text-brand-green transition-colors">
+          Home
+        </Link>
         <Link href="/" className="hover:text-brand-green transition-colors">
           Services
         </Link>
